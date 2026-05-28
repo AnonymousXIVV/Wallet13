@@ -1,0 +1,575 @@
+Attempting to bind to HOST environment variable: 0.0.0.0
+If this was unintentional, check that you haven't mistakenly set it in your shell.
+Learn more here: https://cra.link/advanced-config
+
+[HPM] Proxy created: /  -> http://127.0.0.1:8000
+(node:885) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:885) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[2J[3J[HStarting the development server...
+
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HFailed to compile.
+
+SyntaxError: /home/runner/workspace/src/admin-app/components/KycReview/KycReview.jsx: Expected corresponding JSX closing tag for <>. (779:4)
+[0m [90m 777 |[39m         [33m/[39m[33m>[39m
+ [90m 778 |[39m       )}
+[31m[1m>[22m[39m[90m 779 |[39m     [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+ [90m     |[39m     [31m[1m^[22m[39m
+ [90m 780 |[39m   )[33m;[39m
+ [90m 781 |[39m }
+ [90m 782 |[39m[0m
+[1m[31mERROR[39m[22m in [1m./src/admin-app/components/KycReview/KycReview.jsx[39m[22m
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+SyntaxError: /home/runner/workspace/src/admin-app/components/KycReview/KycReview.jsx: Expected corresponding JSX closing tag for <>. (779:4)
+
+[0m [90m 777 |[39m         [33m/[39m[33m>[39m
+ [90m 778 |[39m       )}
+[31m[1m>[22m[39m[90m 779 |[39m     [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+ [90m     |[39m     [31m[1m^[22m[39m
+ [90m 780 |[39m   )[33m;[39m
+ [90m 781 |[39m }
+ [90m 782 |[39m[0m
+    at constructor (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:365:19)
+    at FlowParserMixin.raise (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6599:19)
+    at FlowParserMixin.jsxParseElementAt (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4720:14)
+    at FlowParserMixin.jsxParseElement (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4749:17)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4759:19)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11081:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11066:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11046:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10899:61)
+    at FlowParserMixin.parseExprOpBaseRightExpr (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10986:34)
+    at FlowParserMixin.parseExprOpRightExpr (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10981:21)
+    at FlowParserMixin.parseExprOp (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10947:27)
+    at FlowParserMixin.parseExprOp (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10953:21)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10908:17)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10881:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10831:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3549:18)
+    at FlowParserMixin.parseExpressionBase (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10784:23)
+    at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:10780:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12426:12)
+    at FlowParserMixin.parseExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10780:17)
+    at FlowParserMixin.jsxParseExpressionContainer (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4632:31)
+    at FlowParserMixin.jsxParseElementAt (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4711:36)
+    at FlowParserMixin.jsxParseElement (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4749:17)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4759:19)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11081:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11066:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11046:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10899:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10904:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10881:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10831:21)
+    at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:3498:39
+    at FlowParserMixin.tryParse (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6907:20)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3498:18)
+    at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:10800:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12426:12)
+    at FlowParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10800:17)
+    at FlowParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12493:17)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11675:28)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3591:18)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11331:23)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4764:20)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11081:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11066:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11046:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10899:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10904:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10881:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10831:21)
+
+webpack compiled with [1m[31m1 error[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m

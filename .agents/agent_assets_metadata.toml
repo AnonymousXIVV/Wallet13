@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "GbnMSsvZ2z40h-ZCUgQUN"
+uri = "file://chainiq-hostinger.zip"
+type = "unspecified"
+title = "chainiq-hostinger.zip (v5 — Leads bulk-delete)"

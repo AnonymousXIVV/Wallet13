@@ -1,0 +1,1070 @@
+Applied migrations: (none)
+Current schema version: 28
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+  - 0004_team_max_size.sql
+  - 0005_leads.sql
+  - 0006_features.sql
+  - 0007_phase_three.sql
+  - 0008_unify_people.sql
+  - 0009_trades_enabled.sql
+  - 0010_card_limits.sql
+  - 0011_card_details.sql
+  - 0012_crypto_addresses.sql
+  - 0013_cards_enabled.sql
+  - 0014_platform_settings.sql
+  - 0015_settings_history.sql
+  - 0016_user_preferences.sql
+  - 0017_user_avatar.sql
+  - 0018_password_changed_at.sql
+  - 0019_staff_plain_password.sql
+  - 0020_sent_notifications_log.sql
+  - 0021_notifications_log_id.sql
+  - 0022_transaction_fee.sql
+  - 0023_appointments.sql
+  - 0024_deposit_requests.sql
+  - 0025_org_soft_delete.sql
+  - 0026_signup_requests.sql
+  - 0027_crypto_address_network.sql
+  - 0028_transaction_visibility.sql
+[Wed May 27 21:51:14 2026] PHP 8.2.23 Development Server (http://0.0.0.0:8000) started
+[Wed May 27 21:51:26 2026] 127.0.0.1:36252 Accepted
+[Wed May 27 21:51:26 2026] 127.0.0.1:36252 [200]: GET /api/platform/settings
+[Wed May 27 21:51:26 2026] 127.0.0.1:36252 Closing
+[Wed May 27 21:51:26 2026] 127.0.0.1:36254 Accepted
+[Wed May 27 21:51:27 2026] 127.0.0.1:36254 [200]: GET /api/market/tradfi
+[Wed May 27 21:51:27 2026] 127.0.0.1:36254 Closing
+[Wed May 27 21:51:27 2026] 127.0.0.1:36270 Accepted
+[Wed May 27 21:51:27 2026] 127.0.0.1:36270 [200]: GET /api/market/fx-rates
+[Wed May 27 21:51:27 2026] 127.0.0.1:36270 Closing
+[Wed May 27 21:51:27 2026] 127.0.0.1:36280 Accepted
+[Wed May 27 21:51:27 2026] 127.0.0.1:36282 Accepted
+[Wed May 27 21:51:27 2026] 127.0.0.1:36280 [200]: GET /api/market/crypto-sparklines?tickers=BTC%2CETH%2CBNB%2CSOL%2CXRP%2CADA%2CDOGE%2CAVAX%2CDOT%2CLINK%2CMATIC%2CLTC%2CUSDT%2CUSDC%2CUNI%2CTRX%2CBCH
+[Wed May 27 21:51:27 2026] 127.0.0.1:36280 Closing
+[Wed May 27 21:51:27 2026] 127.0.0.1:36292 Accepted
+[Wed May 27 21:51:27 2026] 127.0.0.1:36282 [200]: GET /api/platform/settings
+[Wed May 27 21:51:27 2026] 127.0.0.1:36282 Closing
+[Wed May 27 21:51:27 2026] 127.0.0.1:36298 Accepted
+[Wed May 27 21:51:27 2026] 127.0.0.1:36292 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash&fresh=1
+[Wed May 27 21:51:27 2026] 127.0.0.1:36292 Closing
+[Wed May 27 21:51:27 2026] 127.0.0.1:36302 Accepted
+[Wed May 27 21:51:27 2026] 127.0.0.1:36298 [200]: GET /api/market/tradfi
+[Wed May 27 21:51:27 2026] 127.0.0.1:36298 Closing
+[Wed May 27 21:51:28 2026] 127.0.0.1:36302 [200]: GET /api/market/fx-rates
+[Wed May 27 21:51:28 2026] 127.0.0.1:36302 Closing
+[Wed May 27 21:51:29 2026] 127.0.0.1:36318 Accepted
+[Wed May 27 21:51:29 2026] 127.0.0.1:36318 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:51:29 2026] 127.0.0.1:36318 Closing
+[Wed May 27 21:51:32 2026] 127.0.0.1:36322 Accepted
+[Wed May 27 21:51:33 2026] 127.0.0.1:36322 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:51:33 2026] 127.0.0.1:36322 Closing
+[Wed May 27 21:51:35 2026] 127.0.0.1:33292 Accepted
+[Wed May 27 21:51:35 2026] 127.0.0.1:33292 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:51:35 2026] 127.0.0.1:33292 Closing
+[Wed May 27 21:51:38 2026] 127.0.0.1:33296 Accepted
+[Wed May 27 21:51:38 2026] 127.0.0.1:33296 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:51:38 2026] 127.0.0.1:33296 Closing
+[Wed May 27 21:51:41 2026] 127.0.0.1:33310 Accepted
+[Wed May 27 21:51:41 2026] 127.0.0.1:33310 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:51:41 2026] 127.0.0.1:33310 Closing
+[Wed May 27 21:51:44 2026] 127.0.0.1:49524 Accepted
+[Wed May 27 21:51:44 2026] 127.0.0.1:49524 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:51:44 2026] 127.0.0.1:49524 Closing
+[Wed May 27 21:51:46 2026] 127.0.0.1:49540 Accepted
+[Wed May 27 21:51:46 2026] 127.0.0.1:49540 [200]: GET /api/market/tradfi
+[Wed May 27 21:51:46 2026] 127.0.0.1:49540 Closing
+[Wed May 27 21:51:47 2026] 127.0.0.1:49552 Accepted
+[Wed May 27 21:51:47 2026] 127.0.0.1:49552 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:51:47 2026] 127.0.0.1:49552 Closing
+[Wed May 27 21:51:50 2026] 127.0.0.1:49568 Accepted
+[Wed May 27 21:51:50 2026] 127.0.0.1:49568 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:51:50 2026] 127.0.0.1:49568 Closing
+[Wed May 27 21:51:53 2026] 127.0.0.1:49578 Accepted
+[Wed May 27 21:51:53 2026] 127.0.0.1:49578 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:51:53 2026] 127.0.0.1:49578 Closing
+[Wed May 27 21:51:56 2026] 127.0.0.1:44658 Accepted
+[Wed May 27 21:51:56 2026] 127.0.0.1:44658 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:51:56 2026] 127.0.0.1:44658 Closing
+[Wed May 27 21:51:59 2026] 127.0.0.1:44664 Accepted
+[Wed May 27 21:51:59 2026] 127.0.0.1:44664 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:51:59 2026] 127.0.0.1:44664 Closing
+[Wed May 27 21:52:02 2026] 127.0.0.1:44668 Accepted
+[Wed May 27 21:52:02 2026] 127.0.0.1:44668 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:02 2026] 127.0.0.1:44668 Closing
+[Wed May 27 21:52:06 2026] 127.0.0.1:44502 Accepted
+[Wed May 27 21:52:06 2026] 127.0.0.1:44502 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:06 2026] 127.0.0.1:44502 Closing
+[Wed May 27 21:52:07 2026] 127.0.0.1:44508 Accepted
+[Wed May 27 21:52:07 2026] 127.0.0.1:44508 [200]: GET /api/market/tradfi
+[Wed May 27 21:52:07 2026] 127.0.0.1:44508 Closing
+[Wed May 27 21:52:09 2026] 127.0.0.1:44512 Accepted
+[Wed May 27 21:52:09 2026] 127.0.0.1:44512 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:09 2026] 127.0.0.1:44512 Closing
+[Wed May 27 21:52:12 2026] 127.0.0.1:44528 Accepted
+[Wed May 27 21:52:12 2026] 127.0.0.1:44528 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:12 2026] 127.0.0.1:44528 Closing
+[Wed May 27 21:52:15 2026] 127.0.0.1:34254 Accepted
+[Wed May 27 21:52:15 2026] 127.0.0.1:34254 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:15 2026] 127.0.0.1:34254 Closing
+[Wed May 27 21:52:18 2026] 127.0.0.1:34256 Accepted
+[Wed May 27 21:52:18 2026] 127.0.0.1:34256 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:18 2026] 127.0.0.1:34256 Closing
+[Wed May 27 21:52:21 2026] 127.0.0.1:34272 Accepted
+[Wed May 27 21:52:21 2026] 127.0.0.1:34272 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:21 2026] 127.0.0.1:34272 Closing
+[Wed May 27 21:52:24 2026] 127.0.0.1:41502 Accepted
+[Wed May 27 21:52:24 2026] 127.0.0.1:41502 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:24 2026] 127.0.0.1:41502 Closing
+[Wed May 27 21:52:27 2026] 127.0.0.1:41510 Accepted
+[Wed May 27 21:52:27 2026] 127.0.0.1:41510 [200]: GET /api/market/tradfi
+[Wed May 27 21:52:27 2026] 127.0.0.1:41510 Closing
+[Wed May 27 21:52:27 2026] 127.0.0.1:41516 Accepted
+[Wed May 27 21:52:28 2026] 127.0.0.1:41516 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:28 2026] 127.0.0.1:41516 Closing
+[Wed May 27 21:52:30 2026] 127.0.0.1:41518 Accepted
+[Wed May 27 21:52:30 2026] 127.0.0.1:41518 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:30 2026] 127.0.0.1:41518 Closing
+[Wed May 27 21:52:33 2026] 127.0.0.1:41534 Accepted
+[Wed May 27 21:52:33 2026] 127.0.0.1:41534 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:33 2026] 127.0.0.1:41534 Closing
+[Wed May 27 21:52:36 2026] 127.0.0.1:41480 Accepted
+[Wed May 27 21:52:36 2026] 127.0.0.1:41480 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:36 2026] 127.0.0.1:41480 Closing
+[Wed May 27 21:52:39 2026] 127.0.0.1:41492 Accepted
+[Wed May 27 21:52:39 2026] 127.0.0.1:41492 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:39 2026] 127.0.0.1:41492 Closing
+[Wed May 27 21:52:42 2026] 127.0.0.1:41498 Accepted
+[Wed May 27 21:52:42 2026] 127.0.0.1:41498 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:42 2026] 127.0.0.1:41498 Closing
+[Wed May 27 21:52:45 2026] 127.0.0.1:41402 Accepted
+[Wed May 27 21:52:45 2026] 127.0.0.1:41402 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:45 2026] 127.0.0.1:41402 Closing
+[Wed May 27 21:52:47 2026] 127.0.0.1:41404 Accepted
+[Wed May 27 21:52:47 2026] 127.0.0.1:41404 [200]: GET /api/market/tradfi
+[Wed May 27 21:52:47 2026] 127.0.0.1:41404 Closing
+[Wed May 27 21:52:48 2026] 127.0.0.1:41412 Accepted
+[Wed May 27 21:52:48 2026] 127.0.0.1:41412 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:48 2026] 127.0.0.1:41412 Closing
+[Wed May 27 21:52:51 2026] 127.0.0.1:41426 Accepted
+[Wed May 27 21:52:51 2026] 127.0.0.1:41426 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:51 2026] 127.0.0.1:41426 Closing
+[Wed May 27 21:52:54 2026] 127.0.0.1:32838 Accepted
+[Wed May 27 21:52:54 2026] 127.0.0.1:32838 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:54 2026] 127.0.0.1:32838 Closing
+[Wed May 27 21:52:57 2026] 127.0.0.1:32844 Accepted
+[Wed May 27 21:52:57 2026] 127.0.0.1:32844 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:52:57 2026] 127.0.0.1:32844 Closing
+[Wed May 27 21:53:00 2026] 127.0.0.1:32852 Accepted
+[Wed May 27 21:53:00 2026] 127.0.0.1:32852 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:53:00 2026] 127.0.0.1:32852 Closing
+[Wed May 27 21:53:03 2026] 127.0.0.1:32856 Accepted
+[Wed May 27 21:53:03 2026] 127.0.0.1:32856 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:53:03 2026] 127.0.0.1:32856 Closing
+[Wed May 27 21:53:07 2026] 127.0.0.1:54316 Accepted
+[Wed May 27 21:53:07 2026] 127.0.0.1:54316 [200]: GET /api/market/tradfi
+[Wed May 27 21:53:07 2026] 127.0.0.1:54316 Closing
+[Wed May 27 21:53:26 2026] 127.0.0.1:59294 Accepted
+[Wed May 27 21:53:26 2026] 127.0.0.1:59294 [200]: GET /api/market/tradfi
+[Wed May 27 21:53:26 2026] 127.0.0.1:59294 Closing
+[Wed May 27 21:53:28 2026] 127.0.0.1:59298 Accepted
+[Wed May 27 21:53:28 2026] 127.0.0.1:59298 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:53:28 2026] 127.0.0.1:59298 Closing
+[Wed May 27 21:54:28 2026] 127.0.0.1:59184 Accepted
+[Wed May 27 21:54:28 2026] 127.0.0.1:59190 Accepted
+[Wed May 27 21:54:28 2026] 127.0.0.1:59184 [200]: GET /api/market/tradfi
+[Wed May 27 21:54:28 2026] 127.0.0.1:59184 Closing
+[Wed May 27 21:54:29 2026] 127.0.0.1:59190 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:54:29 2026] 127.0.0.1:59190 Closing
+[Wed May 27 21:55:28 2026] 127.0.0.1:54646 Accepted
+[Wed May 27 21:55:28 2026] 127.0.0.1:54660 Accepted
+[Wed May 27 21:55:28 2026] 127.0.0.1:54646 [200]: GET /api/market/tradfi
+[Wed May 27 21:55:28 2026] 127.0.0.1:54646 Closing
+[Wed May 27 21:55:29 2026] 127.0.0.1:54660 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:55:29 2026] 127.0.0.1:54660 Closing
+[Wed May 27 21:56:28 2026] 127.0.0.1:32802 Accepted
+[Wed May 27 21:56:29 2026] 127.0.0.1:32802 [200]: GET /api/market/tradfi
+[Wed May 27 21:56:29 2026] 127.0.0.1:32802 Closing
+[Wed May 27 21:56:29 2026] 127.0.0.1:32808 Accepted
+[Wed May 27 21:56:29 2026] 127.0.0.1:32808 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:56:29 2026] 127.0.0.1:32808 Closing
+[Wed May 27 21:57:28 2026] 127.0.0.1:35970 Accepted
+[Wed May 27 21:57:28 2026] 127.0.0.1:35970 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:57:28 2026] 127.0.0.1:35970 Closing
+[Wed May 27 21:57:28 2026] 127.0.0.1:35986 Accepted
+[Wed May 27 21:57:29 2026] 127.0.0.1:35986 [200]: GET /api/market/tradfi
+[Wed May 27 21:57:29 2026] 127.0.0.1:35986 Closing
+[Wed May 27 21:58:28 2026] 127.0.0.1:43330 Accepted
+[Wed May 27 21:58:28 2026] 127.0.0.1:43330 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:58:28 2026] 127.0.0.1:43330 Closing
+[Wed May 27 21:58:28 2026] 127.0.0.1:43342 Accepted
+[Wed May 27 21:58:29 2026] 127.0.0.1:43342 [200]: GET /api/market/tradfi
+[Wed May 27 21:58:29 2026] 127.0.0.1:43342 Closing
+[Wed May 27 21:59:28 2026] 127.0.0.1:57220 Accepted
+[Wed May 27 21:59:29 2026] 127.0.0.1:57220 [200]: GET /api/market/tradfi
+[Wed May 27 21:59:29 2026] 127.0.0.1:57220 Closing
+[Wed May 27 21:59:29 2026] 127.0.0.1:57230 Accepted
+[Wed May 27 21:59:29 2026] 127.0.0.1:57230 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 21:59:29 2026] 127.0.0.1:57230 Closing
+[Wed May 27 22:00:28 2026] 127.0.0.1:52236 Accepted
+[Wed May 27 22:00:28 2026] 127.0.0.1:52236 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:00:28 2026] 127.0.0.1:52236 Closing
+[Wed May 27 22:00:28 2026] 127.0.0.1:52242 Accepted
+[Wed May 27 22:00:29 2026] 127.0.0.1:52242 [200]: GET /api/market/tradfi
+[Wed May 27 22:00:29 2026] 127.0.0.1:52242 Closing
+[Wed May 27 22:01:28 2026] 127.0.0.1:49906 Accepted
+[Wed May 27 22:01:29 2026] 127.0.0.1:49906 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:01:29 2026] 127.0.0.1:49906 Closing
+[Wed May 27 22:01:29 2026] 127.0.0.1:49914 Accepted
+[Wed May 27 22:01:29 2026] 127.0.0.1:49914 [200]: GET /api/market/tradfi
+[Wed May 27 22:01:29 2026] 127.0.0.1:49914 Closing
+[Wed May 27 22:02:28 2026] 127.0.0.1:47636 Accepted
+[Wed May 27 22:02:28 2026] 127.0.0.1:47652 Accepted
+[Wed May 27 22:02:28 2026] 127.0.0.1:47636 [200]: GET /api/market/tradfi
+[Wed May 27 22:02:28 2026] 127.0.0.1:47636 Closing
+[Wed May 27 22:02:29 2026] 127.0.0.1:47652 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:02:29 2026] 127.0.0.1:47652 Closing
+[Wed May 27 22:03:28 2026] 127.0.0.1:40604 Accepted
+[Wed May 27 22:03:28 2026] 127.0.0.1:40604 [200]: GET /api/market/tradfi
+[Wed May 27 22:03:28 2026] 127.0.0.1:40604 Closing
+[Wed May 27 22:03:28 2026] 127.0.0.1:40618 Accepted
+[Wed May 27 22:03:29 2026] 127.0.0.1:40618 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:03:29 2026] 127.0.0.1:40618 Closing
+[Wed May 27 22:04:28 2026] 127.0.0.1:51448 Accepted
+[Wed May 27 22:04:28 2026] 127.0.0.1:51448 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:04:28 2026] 127.0.0.1:51448 Closing
+[Wed May 27 22:04:29 2026] 127.0.0.1:51458 Accepted
+[Wed May 27 22:04:29 2026] 127.0.0.1:51458 [200]: GET /api/market/tradfi
+[Wed May 27 22:04:29 2026] 127.0.0.1:51458 Closing
+[Wed May 27 22:05:28 2026] 127.0.0.1:59404 Accepted
+[Wed May 27 22:05:28 2026] 127.0.0.1:59414 Accepted
+[Wed May 27 22:05:28 2026] 127.0.0.1:59404 [200]: GET /api/market/tradfi
+[Wed May 27 22:05:28 2026] 127.0.0.1:59404 Closing
+[Wed May 27 22:05:29 2026] 127.0.0.1:59414 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:05:29 2026] 127.0.0.1:59414 Closing
+[Wed May 27 22:06:28 2026] 127.0.0.1:41026 Accepted
+[Wed May 27 22:06:28 2026] 127.0.0.1:41032 Accepted
+[Wed May 27 22:06:28 2026] 127.0.0.1:41026 [200]: GET /api/market/tradfi
+[Wed May 27 22:06:28 2026] 127.0.0.1:41026 Closing
+[Wed May 27 22:06:29 2026] 127.0.0.1:41032 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:06:29 2026] 127.0.0.1:41032 Closing
+[Wed May 27 22:07:28 2026] 127.0.0.1:60328 Accepted
+[Wed May 27 22:07:28 2026] 127.0.0.1:60328 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:07:28 2026] 127.0.0.1:60328 Closing
+[Wed May 27 22:07:28 2026] 127.0.0.1:60340 Accepted
+[Wed May 27 22:07:29 2026] 127.0.0.1:60340 [200]: GET /api/market/tradfi
+[Wed May 27 22:07:29 2026] 127.0.0.1:60340 Closing
+[Wed May 27 22:08:28 2026] 127.0.0.1:55214 Accepted
+[Wed May 27 22:08:28 2026] 127.0.0.1:55222 Accepted
+[Wed May 27 22:08:28 2026] 127.0.0.1:55214 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:08:28 2026] 127.0.0.1:55214 Closing
+[Wed May 27 22:08:29 2026] 127.0.0.1:55222 [200]: GET /api/market/tradfi
+[Wed May 27 22:08:29 2026] 127.0.0.1:55222 Closing
+[Wed May 27 22:09:28 2026] 127.0.0.1:36220 Accepted
+[Wed May 27 22:09:28 2026] 127.0.0.1:36220 [200]: GET /api/market/tradfi
+[Wed May 27 22:09:28 2026] 127.0.0.1:36220 Closing
+[Wed May 27 22:09:28 2026] 127.0.0.1:36224 Accepted
+[Wed May 27 22:09:29 2026] 127.0.0.1:36224 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:09:29 2026] 127.0.0.1:36224 Closing
+[Wed May 27 22:10:28 2026] 127.0.0.1:53754 Accepted
+[Wed May 27 22:10:28 2026] 127.0.0.1:53764 Accepted
+[Wed May 27 22:10:28 2026] 127.0.0.1:53754 [200]: GET /api/market/tradfi
+[Wed May 27 22:10:28 2026] 127.0.0.1:53754 Closing
+[Wed May 27 22:10:29 2026] 127.0.0.1:53764 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:10:29 2026] 127.0.0.1:53764 Closing
+[Wed May 27 22:11:28 2026] 127.0.0.1:39438 Accepted
+[Wed May 27 22:11:28 2026] 127.0.0.1:39438 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:11:28 2026] 127.0.0.1:39438 Closing
+[Wed May 27 22:11:28 2026] 127.0.0.1:39448 Accepted
+[Wed May 27 22:11:29 2026] 127.0.0.1:39448 [200]: GET /api/market/tradfi
+[Wed May 27 22:11:29 2026] 127.0.0.1:39448 Closing
+[Wed May 27 22:12:28 2026] 127.0.0.1:49498 Accepted
+[Wed May 27 22:12:28 2026] 127.0.0.1:49508 Accepted
+[Wed May 27 22:12:28 2026] 127.0.0.1:49498 [200]: GET /api/market/tradfi
+[Wed May 27 22:12:28 2026] 127.0.0.1:49498 Closing
+[Wed May 27 22:12:29 2026] 127.0.0.1:49508 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:12:29 2026] 127.0.0.1:49508 Closing
+[Wed May 27 22:13:28 2026] 127.0.0.1:42478 Accepted
+[Wed May 27 22:13:28 2026] 127.0.0.1:42482 Accepted
+[Wed May 27 22:13:28 2026] 127.0.0.1:42478 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:13:28 2026] 127.0.0.1:42478 Closing
+[Wed May 27 22:13:29 2026] 127.0.0.1:42482 [200]: GET /api/market/tradfi
+[Wed May 27 22:13:29 2026] 127.0.0.1:42482 Closing
+[Wed May 27 22:14:28 2026] 127.0.0.1:38176 Accepted
+[Wed May 27 22:14:28 2026] 127.0.0.1:38176 [200]: GET /api/market/tradfi
+[Wed May 27 22:14:28 2026] 127.0.0.1:38176 Closing
+[Wed May 27 22:14:28 2026] 127.0.0.1:38190 Accepted
+[Wed May 27 22:14:29 2026] 127.0.0.1:38190 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:14:29 2026] 127.0.0.1:38190 Closing
+[Wed May 27 22:15:28 2026] 127.0.0.1:36072 Accepted
+[Wed May 27 22:15:29 2026] 127.0.0.1:36072 [200]: GET /api/market/tradfi
+[Wed May 27 22:15:29 2026] 127.0.0.1:36072 Closing
+[Wed May 27 22:15:29 2026] 127.0.0.1:36082 Accepted
+[Wed May 27 22:15:29 2026] 127.0.0.1:36082 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:15:29 2026] 127.0.0.1:36082 Closing
+[Wed May 27 22:16:28 2026] 127.0.0.1:45180 Accepted
+[Wed May 27 22:16:28 2026] 127.0.0.1:45180 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:16:28 2026] 127.0.0.1:45180 Closing
+[Wed May 27 22:16:28 2026] 127.0.0.1:45190 Accepted
+[Wed May 27 22:16:29 2026] 127.0.0.1:45190 [200]: GET /api/market/tradfi
+[Wed May 27 22:16:29 2026] 127.0.0.1:45190 Closing
+[Wed May 27 22:17:28 2026] 127.0.0.1:47154 Accepted
+[Wed May 27 22:17:28 2026] 127.0.0.1:47154 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:17:28 2026] 127.0.0.1:47154 Closing
+[Wed May 27 22:17:29 2026] 127.0.0.1:47170 Accepted
+[Wed May 27 22:17:29 2026] 127.0.0.1:47170 [200]: GET /api/market/tradfi
+[Wed May 27 22:17:29 2026] 127.0.0.1:47170 Closing
+[Wed May 27 22:18:28 2026] 127.0.0.1:56306 Accepted
+[Wed May 27 22:18:28 2026] 127.0.0.1:56306 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:18:28 2026] 127.0.0.1:56306 Closing
+[Wed May 27 22:18:28 2026] 127.0.0.1:56320 Accepted
+[Wed May 27 22:18:29 2026] 127.0.0.1:56320 [200]: GET /api/market/tradfi
+[Wed May 27 22:18:29 2026] 127.0.0.1:56320 Closing
+[Wed May 27 22:19:28 2026] 127.0.0.1:42054 Accepted
+[Wed May 27 22:19:28 2026] 127.0.0.1:42058 Accepted
+[Wed May 27 22:19:28 2026] 127.0.0.1:42054 [200]: GET /api/market/tradfi
+[Wed May 27 22:19:28 2026] 127.0.0.1:42054 Closing
+[Wed May 27 22:19:29 2026] 127.0.0.1:42058 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:19:29 2026] 127.0.0.1:42058 Closing
+[Wed May 27 22:20:29 2026] 127.0.0.1:50574 Accepted
+[Wed May 27 22:20:29 2026] 127.0.0.1:50580 Accepted
+[Wed May 27 22:20:29 2026] 127.0.0.1:50574 [200]: GET /api/market/tradfi
+[Wed May 27 22:20:29 2026] 127.0.0.1:50574 Closing
+[Wed May 27 22:20:29 2026] 127.0.0.1:50580 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:20:29 2026] 127.0.0.1:50580 Closing
+[Wed May 27 22:21:28 2026] 127.0.0.1:33472 Accepted
+[Wed May 27 22:21:30 2026] 127.0.0.1:33472 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:21:30 2026] 127.0.0.1:33472 Closing
+[Wed May 27 22:21:30 2026] 127.0.0.1:33474 Accepted
+[Wed May 27 22:21:30 2026] 127.0.0.1:33474 [200]: GET /api/market/tradfi
+[Wed May 27 22:21:30 2026] 127.0.0.1:33474 Closing
+[Wed May 27 22:22:28 2026] 127.0.0.1:34902 Accepted
+[Wed May 27 22:22:28 2026] 127.0.0.1:34902 [200]: GET /api/market/tradfi
+[Wed May 27 22:22:28 2026] 127.0.0.1:34902 Closing
+[Wed May 27 22:22:28 2026] 127.0.0.1:34904 Accepted
+[Wed May 27 22:22:29 2026] 127.0.0.1:34904 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:22:29 2026] 127.0.0.1:34904 Closing
+[Wed May 27 22:23:28 2026] 127.0.0.1:51380 Accepted
+[Wed May 27 22:23:28 2026] 127.0.0.1:51382 Accepted
+[Wed May 27 22:23:28 2026] 127.0.0.1:51380 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:23:28 2026] 127.0.0.1:51380 Closing
+[Wed May 27 22:23:29 2026] 127.0.0.1:51382 [200]: GET /api/market/tradfi
+[Wed May 27 22:23:29 2026] 127.0.0.1:51382 Closing
+[Wed May 27 22:24:28 2026] 127.0.0.1:43638 Accepted
+[Wed May 27 22:24:28 2026] 127.0.0.1:43638 [200]: GET /api/market/tradfi
+[Wed May 27 22:24:28 2026] 127.0.0.1:43638 Closing
+[Wed May 27 22:24:28 2026] 127.0.0.1:43646 Accepted
+[Wed May 27 22:24:29 2026] 127.0.0.1:43646 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:24:29 2026] 127.0.0.1:43646 Closing
+[Wed May 27 22:25:28 2026] 127.0.0.1:55626 Accepted
+[Wed May 27 22:25:28 2026] 127.0.0.1:55628 Accepted
+[Wed May 27 22:25:28 2026] 127.0.0.1:55626 [200]: GET /api/market/tradfi
+[Wed May 27 22:25:28 2026] 127.0.0.1:55626 Closing
+[Wed May 27 22:25:29 2026] 127.0.0.1:55628 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:25:29 2026] 127.0.0.1:55628 Closing
+[Wed May 27 22:26:28 2026] 127.0.0.1:60612 Accepted
+[Wed May 27 22:26:28 2026] 127.0.0.1:60622 Accepted
+[Wed May 27 22:26:28 2026] 127.0.0.1:60612 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:26:28 2026] 127.0.0.1:60612 Closing
+[Wed May 27 22:26:29 2026] 127.0.0.1:60622 [200]: GET /api/market/tradfi
+[Wed May 27 22:26:29 2026] 127.0.0.1:60622 Closing
+[Wed May 27 22:27:28 2026] 127.0.0.1:57872 Accepted
+[Wed May 27 22:27:28 2026] 127.0.0.1:57888 Accepted
+[Wed May 27 22:27:28 2026] 127.0.0.1:57872 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:27:28 2026] 127.0.0.1:57872 Closing
+[Wed May 27 22:27:29 2026] 127.0.0.1:57888 [200]: GET /api/market/tradfi
+[Wed May 27 22:27:29 2026] 127.0.0.1:57888 Closing
+[Wed May 27 22:28:28 2026] 127.0.0.1:59978 Accepted
+[Wed May 27 22:28:28 2026] 127.0.0.1:59978 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:28:28 2026] 127.0.0.1:59978 Closing
+[Wed May 27 22:28:28 2026] 127.0.0.1:59982 Accepted
+[Wed May 27 22:28:29 2026] 127.0.0.1:59982 [200]: GET /api/market/tradfi
+[Wed May 27 22:28:29 2026] 127.0.0.1:59982 Closing
+[Wed May 27 22:29:28 2026] 127.0.0.1:37920 Accepted
+[Wed May 27 22:29:28 2026] 127.0.0.1:37920 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:29:28 2026] 127.0.0.1:37920 Closing
+[Wed May 27 22:29:28 2026] 127.0.0.1:37934 Accepted
+[Wed May 27 22:29:29 2026] 127.0.0.1:37934 [200]: GET /api/market/tradfi
+[Wed May 27 22:29:29 2026] 127.0.0.1:37934 Closing
+[Wed May 27 22:30:28 2026] 127.0.0.1:48394 Accepted
+[Wed May 27 22:30:28 2026] 127.0.0.1:48394 [200]: GET /api/market/tradfi
+[Wed May 27 22:30:28 2026] 127.0.0.1:48394 Closing
+[Wed May 27 22:30:28 2026] 127.0.0.1:48408 Accepted
+[Wed May 27 22:30:29 2026] 127.0.0.1:48408 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:30:29 2026] 127.0.0.1:48408 Closing
+[Wed May 27 22:31:28 2026] 127.0.0.1:60648 Accepted
+[Wed May 27 22:31:28 2026] 127.0.0.1:60648 [200]: GET /api/market/tradfi
+[Wed May 27 22:31:28 2026] 127.0.0.1:60648 Closing
+[Wed May 27 22:31:28 2026] 127.0.0.1:60654 Accepted
+[Wed May 27 22:31:29 2026] 127.0.0.1:60654 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:31:29 2026] 127.0.0.1:60654 Closing
+[Wed May 27 22:32:28 2026] 127.0.0.1:47804 Accepted
+[Wed May 27 22:32:28 2026] 127.0.0.1:47804 [200]: GET /api/market/tradfi
+[Wed May 27 22:32:28 2026] 127.0.0.1:47804 Closing
+[Wed May 27 22:32:28 2026] 127.0.0.1:47810 Accepted
+[Wed May 27 22:32:29 2026] 127.0.0.1:47810 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:32:29 2026] 127.0.0.1:47810 Closing
+[Wed May 27 22:33:28 2026] 127.0.0.1:53750 Accepted
+[Wed May 27 22:33:29 2026] 127.0.0.1:53750 [200]: GET /api/market/tradfi
+[Wed May 27 22:33:29 2026] 127.0.0.1:53750 Closing
+[Wed May 27 22:33:29 2026] 127.0.0.1:53762 Accepted
+[Wed May 27 22:33:29 2026] 127.0.0.1:53762 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:33:29 2026] 127.0.0.1:53762 Closing
+[Wed May 27 22:34:28 2026] 127.0.0.1:49234 Accepted
+[Wed May 27 22:34:28 2026] 127.0.0.1:49244 Accepted
+[Wed May 27 22:34:28 2026] 127.0.0.1:49234 [200]: GET /api/market/tradfi
+[Wed May 27 22:34:28 2026] 127.0.0.1:49234 Closing
+[Wed May 27 22:34:29 2026] 127.0.0.1:49244 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:34:29 2026] 127.0.0.1:49244 Closing
+[Wed May 27 22:35:28 2026] 127.0.0.1:57600 Accepted
+[Wed May 27 22:35:28 2026] 127.0.0.1:57600 [200]: GET /api/market/tradfi
+[Wed May 27 22:35:28 2026] 127.0.0.1:57600 Closing
+[Wed May 27 22:35:28 2026] 127.0.0.1:57610 Accepted
+[Wed May 27 22:35:29 2026] 127.0.0.1:57610 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:35:29 2026] 127.0.0.1:57610 Closing
+[Wed May 27 22:36:28 2026] 127.0.0.1:37248 Accepted
+[Wed May 27 22:36:28 2026] 127.0.0.1:37258 Accepted
+[Wed May 27 22:36:28 2026] 127.0.0.1:37248 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:36:28 2026] 127.0.0.1:37248 Closing
+[Wed May 27 22:36:29 2026] 127.0.0.1:37258 [200]: GET /api/market/tradfi
+[Wed May 27 22:36:29 2026] 127.0.0.1:37258 Closing
+[Wed May 27 22:37:28 2026] 127.0.0.1:58302 Accepted
+[Wed May 27 22:37:28 2026] 127.0.0.1:58304 Accepted
+[Wed May 27 22:37:28 2026] 127.0.0.1:58302 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:37:28 2026] 127.0.0.1:58302 Closing
+[Wed May 27 22:37:29 2026] 127.0.0.1:58304 [200]: GET /api/market/tradfi
+[Wed May 27 22:37:29 2026] 127.0.0.1:58304 Closing
+[Wed May 27 22:38:28 2026] 127.0.0.1:33050 Accepted
+[Wed May 27 22:38:29 2026] 127.0.0.1:33050 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:38:29 2026] 127.0.0.1:33050 Closing
+[Wed May 27 22:38:29 2026] 127.0.0.1:33064 Accepted
+[Wed May 27 22:38:29 2026] 127.0.0.1:33064 [200]: GET /api/market/tradfi
+[Wed May 27 22:38:29 2026] 127.0.0.1:33064 Closing
+[Wed May 27 22:39:28 2026] 127.0.0.1:53856 Accepted
+[Wed May 27 22:39:28 2026] 127.0.0.1:53856 [200]: GET /api/market/tradfi
+[Wed May 27 22:39:28 2026] 127.0.0.1:53856 Closing
+[Wed May 27 22:39:28 2026] 127.0.0.1:53866 Accepted
+[Wed May 27 22:39:29 2026] 127.0.0.1:53866 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:39:29 2026] 127.0.0.1:53866 Closing
+[Wed May 27 22:40:28 2026] 127.0.0.1:53972 Accepted
+[Wed May 27 22:40:28 2026] 127.0.0.1:53972 [200]: GET /api/market/tradfi
+[Wed May 27 22:40:28 2026] 127.0.0.1:53972 Closing
+[Wed May 27 22:40:28 2026] 127.0.0.1:53982 Accepted
+[Wed May 27 22:40:29 2026] 127.0.0.1:53982 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:40:29 2026] 127.0.0.1:53982 Closing
+[Wed May 27 22:41:28 2026] 127.0.0.1:45648 Accepted
+[Wed May 27 22:41:29 2026] 127.0.0.1:45648 [200]: GET /api/market/tradfi
+[Wed May 27 22:41:29 2026] 127.0.0.1:45648 Closing
+[Wed May 27 22:41:29 2026] 127.0.0.1:45664 Accepted
+[Wed May 27 22:41:29 2026] 127.0.0.1:45664 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:41:29 2026] 127.0.0.1:45664 Closing
+[Wed May 27 22:42:28 2026] 127.0.0.1:59500 Accepted
+[Wed May 27 22:42:28 2026] 127.0.0.1:59500 [200]: GET /api/market/tradfi
+[Wed May 27 22:42:28 2026] 127.0.0.1:59500 Closing
+[Wed May 27 22:42:28 2026] 127.0.0.1:59504 Accepted
+[Wed May 27 22:42:29 2026] 127.0.0.1:59504 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:42:29 2026] 127.0.0.1:59504 Closing
+[Wed May 27 22:43:28 2026] 127.0.0.1:58426 Accepted
+[Wed May 27 22:43:28 2026] 127.0.0.1:58426 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:43:28 2026] 127.0.0.1:58426 Closing
+[Wed May 27 22:43:28 2026] 127.0.0.1:58434 Accepted
+[Wed May 27 22:43:29 2026] 127.0.0.1:58434 [200]: GET /api/market/tradfi
+[Wed May 27 22:43:29 2026] 127.0.0.1:58434 Closing
+[Wed May 27 22:44:28 2026] 127.0.0.1:50842 Accepted
+[Wed May 27 22:44:28 2026] 127.0.0.1:50842 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:44:28 2026] 127.0.0.1:50842 Closing
+[Wed May 27 22:44:28 2026] 127.0.0.1:50854 Accepted
+[Wed May 27 22:44:29 2026] 127.0.0.1:50854 [200]: GET /api/market/tradfi
+[Wed May 27 22:44:29 2026] 127.0.0.1:50854 Closing
+[Wed May 27 22:45:28 2026] 127.0.0.1:40484 Accepted
+[Wed May 27 22:45:28 2026] 127.0.0.1:40484 [200]: GET /api/market/tradfi
+[Wed May 27 22:45:28 2026] 127.0.0.1:40484 Closing
+[Wed May 27 22:45:28 2026] 127.0.0.1:40500 Accepted
+[Wed May 27 22:45:29 2026] 127.0.0.1:40500 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:45:29 2026] 127.0.0.1:40500 Closing
+[Wed May 27 22:46:28 2026] 127.0.0.1:35878 Accepted
+[Wed May 27 22:46:28 2026] 127.0.0.1:35894 Accepted
+[Wed May 27 22:46:28 2026] 127.0.0.1:35878 [200]: GET /api/market/tradfi
+[Wed May 27 22:46:28 2026] 127.0.0.1:35878 Closing
+[Wed May 27 22:46:29 2026] 127.0.0.1:35894 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:46:29 2026] 127.0.0.1:35894 Closing
+[Wed May 27 22:47:28 2026] 127.0.0.1:34796 Accepted
+[Wed May 27 22:47:28 2026] 127.0.0.1:34806 Accepted
+[Wed May 27 22:47:28 2026] 127.0.0.1:34796 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:47:28 2026] 127.0.0.1:34796 Closing
+[Wed May 27 22:47:29 2026] 127.0.0.1:34806 [200]: GET /api/market/tradfi
+[Wed May 27 22:47:29 2026] 127.0.0.1:34806 Closing
+[Wed May 27 22:48:28 2026] 127.0.0.1:35362 Accepted
+[Wed May 27 22:48:28 2026] 127.0.0.1:35362 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:48:28 2026] 127.0.0.1:35362 Closing
+[Wed May 27 22:48:28 2026] 127.0.0.1:35372 Accepted
+[Wed May 27 22:48:29 2026] 127.0.0.1:35372 [200]: GET /api/market/tradfi
+[Wed May 27 22:48:29 2026] 127.0.0.1:35372 Closing
+[Wed May 27 22:49:28 2026] 127.0.0.1:56010 Accepted
+[Wed May 27 22:49:28 2026] 127.0.0.1:56022 Accepted
+[Wed May 27 22:49:29 2026] 127.0.0.1:56010 [200]: GET /api/market/tradfi
+[Wed May 27 22:49:29 2026] 127.0.0.1:56010 Closing
+[Wed May 27 22:49:29 2026] 127.0.0.1:56022 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:49:29 2026] 127.0.0.1:56022 Closing
+[Wed May 27 22:50:29 2026] 127.0.0.1:41212 Accepted
+[Wed May 27 22:50:29 2026] 127.0.0.1:41212 [200]: GET /api/market/tradfi
+[Wed May 27 22:50:29 2026] 127.0.0.1:41212 Closing
+[Wed May 27 22:50:29 2026] 127.0.0.1:41214 Accepted
+[Wed May 27 22:50:29 2026] 127.0.0.1:41214 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:50:29 2026] 127.0.0.1:41214 Closing
+[Wed May 27 22:51:26 2026] 127.0.0.1:57068 Accepted
+[Wed May 27 22:51:26 2026] 127.0.0.1:57068 [200]: GET /api/market/fx-rates
+[Wed May 27 22:51:26 2026] 127.0.0.1:57068 Closing
+[Wed May 27 22:51:28 2026] 127.0.0.1:57084 Accepted
+[Wed May 27 22:51:28 2026] 127.0.0.1:57100 Accepted
+[Wed May 27 22:51:29 2026] 127.0.0.1:57084 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:51:29 2026] 127.0.0.1:57084 Closing
+[Wed May 27 22:51:29 2026] 127.0.0.1:57100 [200]: GET /api/market/tradfi
+[Wed May 27 22:51:29 2026] 127.0.0.1:57100 Closing
+[Wed May 27 22:52:28 2026] 127.0.0.1:42244 Accepted
+[Wed May 27 22:52:28 2026] 127.0.0.1:42244 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:52:28 2026] 127.0.0.1:42244 Closing
+[Wed May 27 22:52:29 2026] 127.0.0.1:42246 Accepted
+[Wed May 27 22:52:29 2026] 127.0.0.1:42246 [200]: GET /api/market/tradfi
+[Wed May 27 22:52:29 2026] 127.0.0.1:42246 Closing
+[Wed May 27 22:53:28 2026] 127.0.0.1:48554 Accepted
+[Wed May 27 22:53:28 2026] 127.0.0.1:48560 Accepted
+[Wed May 27 22:53:28 2026] 127.0.0.1:48554 [200]: GET /api/market/tradfi
+[Wed May 27 22:53:28 2026] 127.0.0.1:48554 Closing
+[Wed May 27 22:53:29 2026] 127.0.0.1:48560 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:53:29 2026] 127.0.0.1:48560 Closing
+[Wed May 27 22:54:28 2026] 127.0.0.1:45722 Accepted
+[Wed May 27 22:54:28 2026] 127.0.0.1:45722 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:54:28 2026] 127.0.0.1:45722 Closing
+[Wed May 27 22:54:28 2026] 127.0.0.1:45728 Accepted
+[Wed May 27 22:54:29 2026] 127.0.0.1:45728 [200]: GET /api/market/tradfi
+[Wed May 27 22:54:29 2026] 127.0.0.1:45728 Closing
+[Wed May 27 22:55:28 2026] 127.0.0.1:47130 Accepted
+[Wed May 27 22:55:28 2026] 127.0.0.1:47142 Accepted
+[Wed May 27 22:55:29 2026] 127.0.0.1:47130 [200]: GET /api/market/tradfi
+[Wed May 27 22:55:29 2026] 127.0.0.1:47130 Closing
+[Wed May 27 22:55:29 2026] 127.0.0.1:47142 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:55:29 2026] 127.0.0.1:47142 Closing
+[Wed May 27 22:56:28 2026] 127.0.0.1:58930 Accepted
+[Wed May 27 22:56:28 2026] 127.0.0.1:58930 [200]: GET /api/market/tradfi
+[Wed May 27 22:56:28 2026] 127.0.0.1:58930 Closing
+[Wed May 27 22:56:28 2026] 127.0.0.1:58946 Accepted
+[Wed May 27 22:56:29 2026] 127.0.0.1:58946 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:56:29 2026] 127.0.0.1:58946 Closing
+[Wed May 27 22:57:28 2026] 127.0.0.1:56316 Accepted
+[Wed May 27 22:57:28 2026] 127.0.0.1:56332 Accepted
+[Wed May 27 22:57:28 2026] 127.0.0.1:56316 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:57:28 2026] 127.0.0.1:56316 Closing
+[Wed May 27 22:57:29 2026] 127.0.0.1:56332 [200]: GET /api/market/tradfi
+[Wed May 27 22:57:29 2026] 127.0.0.1:56332 Closing
+[Wed May 27 22:58:28 2026] 127.0.0.1:46222 Accepted
+[Wed May 27 22:58:28 2026] 127.0.0.1:46234 Accepted
+[Wed May 27 22:58:28 2026] 127.0.0.1:46222 [200]: GET /api/market/tradfi
+[Wed May 27 22:58:28 2026] 127.0.0.1:46222 Closing
+[Wed May 27 22:58:29 2026] 127.0.0.1:46234 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:58:29 2026] 127.0.0.1:46234 Closing
+[Wed May 27 22:59:28 2026] 127.0.0.1:53324 Accepted
+[Wed May 27 22:59:28 2026] 127.0.0.1:53330 Accepted
+[Wed May 27 22:59:28 2026] 127.0.0.1:53324 [200]: GET /api/market/tradfi
+[Wed May 27 22:59:28 2026] 127.0.0.1:53324 Closing
+[Wed May 27 22:59:29 2026] 127.0.0.1:53330 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 22:59:29 2026] 127.0.0.1:53330 Closing
+[Wed May 27 23:00:28 2026] 127.0.0.1:34548 Accepted
+[Wed May 27 23:00:28 2026] 127.0.0.1:34550 Accepted
+[Wed May 27 23:00:28 2026] 127.0.0.1:34548 [200]: GET /api/market/tradfi
+[Wed May 27 23:00:28 2026] 127.0.0.1:34548 Closing
+[Wed May 27 23:00:29 2026] 127.0.0.1:34550 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:00:29 2026] 127.0.0.1:34550 Closing
+[Wed May 27 23:01:28 2026] 127.0.0.1:56132 Accepted
+[Wed May 27 23:01:28 2026] 127.0.0.1:56138 Accepted
+[Wed May 27 23:01:28 2026] 127.0.0.1:56132 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:01:28 2026] 127.0.0.1:56132 Closing
+[Wed May 27 23:01:29 2026] 127.0.0.1:56138 [200]: GET /api/market/tradfi
+[Wed May 27 23:01:29 2026] 127.0.0.1:56138 Closing
+[Wed May 27 23:02:28 2026] 127.0.0.1:58054 Accepted
+[Wed May 27 23:02:28 2026] 127.0.0.1:58054 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:02:28 2026] 127.0.0.1:58054 Closing
+[Wed May 27 23:02:28 2026] 127.0.0.1:58070 Accepted
+[Wed May 27 23:02:29 2026] 127.0.0.1:58070 [200]: GET /api/market/tradfi
+[Wed May 27 23:02:29 2026] 127.0.0.1:58070 Closing
+[Wed May 27 23:03:28 2026] 127.0.0.1:33444 Accepted
+[Wed May 27 23:03:28 2026] 127.0.0.1:33460 Accepted
+[Wed May 27 23:03:28 2026] 127.0.0.1:33444 [200]: GET /api/market/tradfi
+[Wed May 27 23:03:28 2026] 127.0.0.1:33444 Closing
+[Wed May 27 23:03:29 2026] 127.0.0.1:33460 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:03:29 2026] 127.0.0.1:33460 Closing
+[Wed May 27 23:04:28 2026] 127.0.0.1:47856 Accepted
+[Wed May 27 23:04:28 2026] 127.0.0.1:47856 [200]: GET /api/market/tradfi
+[Wed May 27 23:04:28 2026] 127.0.0.1:47856 Closing
+[Wed May 27 23:04:28 2026] 127.0.0.1:47872 Accepted
+[Wed May 27 23:04:29 2026] 127.0.0.1:47872 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:04:29 2026] 127.0.0.1:47872 Closing
+[Wed May 27 23:05:28 2026] 127.0.0.1:58462 Accepted
+[Wed May 27 23:05:28 2026] 127.0.0.1:58472 Accepted
+[Wed May 27 23:05:28 2026] 127.0.0.1:58462 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:05:28 2026] 127.0.0.1:58462 Closing
+[Wed May 27 23:05:29 2026] 127.0.0.1:58472 [200]: GET /api/market/tradfi
+[Wed May 27 23:05:29 2026] 127.0.0.1:58472 Closing
+[Wed May 27 23:06:28 2026] 127.0.0.1:35044 Accepted
+[Wed May 27 23:06:28 2026] 127.0.0.1:35044 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:06:28 2026] 127.0.0.1:35044 Closing
+[Wed May 27 23:06:28 2026] 127.0.0.1:35048 Accepted
+[Wed May 27 23:06:29 2026] 127.0.0.1:35048 [200]: GET /api/market/tradfi
+[Wed May 27 23:06:29 2026] 127.0.0.1:35048 Closing
+[Wed May 27 23:07:28 2026] 127.0.0.1:40412 Accepted
+[Wed May 27 23:07:28 2026] 127.0.0.1:40412 [200]: GET /api/market/tradfi
+[Wed May 27 23:07:28 2026] 127.0.0.1:40412 Closing
+[Wed May 27 23:07:28 2026] 127.0.0.1:40428 Accepted
+[Wed May 27 23:07:29 2026] 127.0.0.1:40428 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:07:29 2026] 127.0.0.1:40428 Closing
+[Wed May 27 23:08:28 2026] 127.0.0.1:52756 Accepted
+[Wed May 27 23:08:28 2026] 127.0.0.1:52756 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:08:28 2026] 127.0.0.1:52756 Closing
+[Wed May 27 23:08:28 2026] 127.0.0.1:52764 Accepted
+[Wed May 27 23:08:29 2026] 127.0.0.1:52764 [200]: GET /api/market/tradfi
+[Wed May 27 23:08:29 2026] 127.0.0.1:52764 Closing
+[Wed May 27 23:09:28 2026] 127.0.0.1:49578 Accepted
+[Wed May 27 23:09:28 2026] 127.0.0.1:49578 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:09:28 2026] 127.0.0.1:49578 Closing
+[Wed May 27 23:09:28 2026] 127.0.0.1:49588 Accepted
+[Wed May 27 23:09:29 2026] 127.0.0.1:49588 [200]: GET /api/market/tradfi
+[Wed May 27 23:09:29 2026] 127.0.0.1:49588 Closing
+[Wed May 27 23:10:28 2026] 127.0.0.1:54764 Accepted
+[Wed May 27 23:10:28 2026] 127.0.0.1:54764 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:10:28 2026] 127.0.0.1:54764 Closing
+[Wed May 27 23:10:28 2026] 127.0.0.1:54774 Accepted
+[Wed May 27 23:10:29 2026] 127.0.0.1:54774 [200]: GET /api/market/tradfi
+[Wed May 27 23:10:29 2026] 127.0.0.1:54774 Closing
+[Wed May 27 23:11:28 2026] 127.0.0.1:38334 Accepted
+[Wed May 27 23:11:28 2026] 127.0.0.1:38334 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:11:28 2026] 127.0.0.1:38334 Closing
+[Wed May 27 23:11:28 2026] 127.0.0.1:38350 Accepted
+[Wed May 27 23:11:29 2026] 127.0.0.1:38350 [200]: GET /api/market/tradfi
+[Wed May 27 23:11:29 2026] 127.0.0.1:38350 Closing
+[Wed May 27 23:12:28 2026] 127.0.0.1:46370 Accepted
+[Wed May 27 23:12:28 2026] 127.0.0.1:46386 Accepted
+[Wed May 27 23:12:28 2026] 127.0.0.1:46370 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:12:28 2026] 127.0.0.1:46370 Closing
+[Wed May 27 23:12:29 2026] 127.0.0.1:46386 [200]: GET /api/market/tradfi
+[Wed May 27 23:12:29 2026] 127.0.0.1:46386 Closing
+[Wed May 27 23:13:28 2026] 127.0.0.1:51272 Accepted
+[Wed May 27 23:13:28 2026] 127.0.0.1:51272 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:13:28 2026] 127.0.0.1:51272 Closing
+[Wed May 27 23:13:28 2026] 127.0.0.1:51280 Accepted
+[Wed May 27 23:13:29 2026] 127.0.0.1:51280 [200]: GET /api/market/tradfi
+[Wed May 27 23:13:29 2026] 127.0.0.1:51280 Closing
+[Wed May 27 23:14:28 2026] 127.0.0.1:56634 Accepted
+[Wed May 27 23:14:28 2026] 127.0.0.1:56650 Accepted
+[Wed May 27 23:14:28 2026] 127.0.0.1:56634 [200]: GET /api/market/tradfi
+[Wed May 27 23:14:28 2026] 127.0.0.1:56634 Closing
+[Wed May 27 23:14:29 2026] 127.0.0.1:56650 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:14:29 2026] 127.0.0.1:56650 Closing
+[Wed May 27 23:15:28 2026] 127.0.0.1:58562 Accepted
+[Wed May 27 23:15:28 2026] 127.0.0.1:58564 Accepted
+[Wed May 27 23:15:28 2026] 127.0.0.1:58562 [200]: GET /api/market/tradfi
+[Wed May 27 23:15:28 2026] 127.0.0.1:58562 Closing
+[Wed May 27 23:15:29 2026] 127.0.0.1:58564 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:15:29 2026] 127.0.0.1:58564 Closing
+[Wed May 27 23:16:28 2026] 127.0.0.1:45894 Accepted
+[Wed May 27 23:16:28 2026] 127.0.0.1:45894 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:16:28 2026] 127.0.0.1:45894 Closing
+[Wed May 27 23:16:28 2026] 127.0.0.1:45896 Accepted
+[Wed May 27 23:16:29 2026] 127.0.0.1:45896 [200]: GET /api/market/tradfi
+[Wed May 27 23:16:29 2026] 127.0.0.1:45896 Closing
+[Wed May 27 23:17:28 2026] 127.0.0.1:55230 Accepted
+[Wed May 27 23:17:29 2026] 127.0.0.1:55230 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:17:29 2026] 127.0.0.1:55230 Closing
+[Wed May 27 23:17:29 2026] 127.0.0.1:55238 Accepted
+[Wed May 27 23:17:30 2026] 127.0.0.1:55238 [200]: GET /api/market/tradfi
+[Wed May 27 23:17:30 2026] 127.0.0.1:55238 Closing
+[Wed May 27 23:18:28 2026] 127.0.0.1:42256 Accepted
+[Wed May 27 23:18:28 2026] 127.0.0.1:42256 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:18:28 2026] 127.0.0.1:42256 Closing
+[Wed May 27 23:18:28 2026] 127.0.0.1:42268 Accepted
+[Wed May 27 23:18:29 2026] 127.0.0.1:42268 [200]: GET /api/market/tradfi
+[Wed May 27 23:18:29 2026] 127.0.0.1:42268 Closing
+[Wed May 27 23:19:28 2026] 127.0.0.1:37012 Accepted
+[Wed May 27 23:19:28 2026] 127.0.0.1:37012 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:19:28 2026] 127.0.0.1:37012 Closing
+[Wed May 27 23:19:28 2026] 127.0.0.1:37016 Accepted
+[Wed May 27 23:19:29 2026] 127.0.0.1:37016 [200]: GET /api/market/tradfi
+[Wed May 27 23:19:29 2026] 127.0.0.1:37016 Closing
+[Wed May 27 23:20:29 2026] 127.0.0.1:42482 Accepted
+[Wed May 27 23:20:29 2026] 127.0.0.1:42492 Accepted
+[Wed May 27 23:20:29 2026] 127.0.0.1:42482 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:20:29 2026] 127.0.0.1:42482 Closing
+[Wed May 27 23:20:29 2026] 127.0.0.1:42492 [200]: GET /api/market/tradfi
+[Wed May 27 23:20:29 2026] 127.0.0.1:42492 Closing
+[Wed May 27 23:21:28 2026] 127.0.0.1:36044 Accepted
+[Wed May 27 23:21:28 2026] 127.0.0.1:36050 Accepted
+[Wed May 27 23:21:28 2026] 127.0.0.1:36044 [200]: GET /api/market/tradfi
+[Wed May 27 23:21:28 2026] 127.0.0.1:36044 Closing
+[Wed May 27 23:21:29 2026] 127.0.0.1:36050 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:21:29 2026] 127.0.0.1:36050 Closing
+[Wed May 27 23:22:04 2026] 127.0.0.1:53600 Accepted
+[Wed May 27 23:22:04 2026] 127.0.0.1:53600 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:04 2026] 127.0.0.1:53600 Closing
+[Wed May 27 23:22:04 2026] 127.0.0.1:53612 Accepted
+[Wed May 27 23:22:04 2026] 127.0.0.1:53612 [200]: GET /api/market/tradfi
+[Wed May 27 23:22:04 2026] 127.0.0.1:53612 Closing
+[Wed May 27 23:22:06 2026] 127.0.0.1:53614 Accepted
+[Wed May 27 23:22:06 2026] 127.0.0.1:53614 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:06 2026] 127.0.0.1:53614 Closing
+[Wed May 27 23:22:07 2026] 127.0.0.1:53628 Accepted
+[Wed May 27 23:22:07 2026] 127.0.0.1:53628 [200]: GET /api/market/tradfi
+[Wed May 27 23:22:07 2026] 127.0.0.1:53628 Closing
+[Wed May 27 23:22:09 2026] 127.0.0.1:53644 Accepted
+[Wed May 27 23:22:09 2026] 127.0.0.1:53644 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:09 2026] 127.0.0.1:53644 Closing
+[Wed May 27 23:22:12 2026] 127.0.0.1:53660 Accepted
+[Wed May 27 23:22:12 2026] 127.0.0.1:53660 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:12 2026] 127.0.0.1:53660 Closing
+[Wed May 27 23:22:15 2026] 127.0.0.1:59434 Accepted
+[Wed May 27 23:22:15 2026] 127.0.0.1:59434 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:15 2026] 127.0.0.1:59434 Closing
+[Wed May 27 23:22:18 2026] 127.0.0.1:59446 Accepted
+[Wed May 27 23:22:18 2026] 127.0.0.1:59446 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:18 2026] 127.0.0.1:59446 Closing
+[Wed May 27 23:22:21 2026] 127.0.0.1:59452 Accepted
+[Wed May 27 23:22:21 2026] 127.0.0.1:59452 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:21 2026] 127.0.0.1:59452 Closing
+[Wed May 27 23:22:24 2026] 127.0.0.1:50636 Accepted
+[Wed May 27 23:22:24 2026] 127.0.0.1:50636 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:24 2026] 127.0.0.1:50636 Closing
+[Wed May 27 23:22:27 2026] 127.0.0.1:50650 Accepted
+[Wed May 27 23:22:27 2026] 127.0.0.1:50666 Accepted
+[Wed May 27 23:22:27 2026] 127.0.0.1:50650 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:27 2026] 127.0.0.1:50650 Closing
+[Wed May 27 23:22:28 2026] 127.0.0.1:50666 [200]: GET /api/market/tradfi
+[Wed May 27 23:22:28 2026] 127.0.0.1:50666 Closing
+[Wed May 27 23:22:30 2026] 127.0.0.1:50668 Accepted
+[Wed May 27 23:22:30 2026] 127.0.0.1:50668 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:30 2026] 127.0.0.1:50668 Closing
+[Wed May 27 23:22:33 2026] 127.0.0.1:50684 Accepted
+[Wed May 27 23:22:34 2026] 127.0.0.1:50684 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:34 2026] 127.0.0.1:50684 Closing
+[Wed May 27 23:22:36 2026] 127.0.0.1:34116 Accepted
+[Wed May 27 23:22:36 2026] 127.0.0.1:34116 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:36 2026] 127.0.0.1:34116 Closing
+[Wed May 27 23:22:39 2026] 127.0.0.1:34132 Accepted
+[Wed May 27 23:22:39 2026] 127.0.0.1:34132 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:39 2026] 127.0.0.1:34132 Closing
+[Wed May 27 23:22:42 2026] 127.0.0.1:34148 Accepted
+[Wed May 27 23:22:42 2026] 127.0.0.1:34148 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:42 2026] 127.0.0.1:34148 Closing
+[Wed May 27 23:22:45 2026] 127.0.0.1:39422 Accepted
+[Wed May 27 23:22:45 2026] 127.0.0.1:39422 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:45 2026] 127.0.0.1:39422 Closing
+[Wed May 27 23:22:47 2026] 127.0.0.1:39436 Accepted
+[Wed May 27 23:22:47 2026] 127.0.0.1:39436 [200]: GET /api/market/tradfi
+[Wed May 27 23:22:47 2026] 127.0.0.1:39436 Closing
+[Wed May 27 23:22:47 2026] 127.0.0.1:39452 Accepted
+[Wed May 27 23:22:47 2026] 127.0.0.1:39452 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:47 2026] 127.0.0.1:39452 Closing
+[Wed May 27 23:22:51 2026] 127.0.0.1:39466 Accepted
+[Wed May 27 23:22:51 2026] 127.0.0.1:39466 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:51 2026] 127.0.0.1:39466 Closing
+[Wed May 27 23:22:54 2026] 127.0.0.1:40294 Accepted
+[Wed May 27 23:22:54 2026] 127.0.0.1:40294 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:54 2026] 127.0.0.1:40294 Closing
+[Wed May 27 23:22:57 2026] 127.0.0.1:40310 Accepted
+[Wed May 27 23:22:57 2026] 127.0.0.1:40310 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:22:57 2026] 127.0.0.1:40310 Closing
+[Wed May 27 23:23:00 2026] 127.0.0.1:40322 Accepted
+[Wed May 27 23:23:01 2026] 127.0.0.1:40322 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:23:01 2026] 127.0.0.1:40322 Closing
+[Wed May 27 23:23:03 2026] 127.0.0.1:40328 Accepted
+[Wed May 27 23:23:03 2026] 127.0.0.1:40328 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:23:03 2026] 127.0.0.1:40328 Closing
+[Wed May 27 23:23:28 2026] 127.0.0.1:37878 Accepted
+[Wed May 27 23:23:28 2026] 127.0.0.1:37878 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:23:28 2026] 127.0.0.1:37878 Closing
+[Wed May 27 23:23:28 2026] 127.0.0.1:37892 Accepted
+[Wed May 27 23:23:29 2026] 127.0.0.1:37892 [200]: GET /api/market/tradfi
+[Wed May 27 23:23:29 2026] 127.0.0.1:37892 Closing
+[Wed May 27 23:24:28 2026] 127.0.0.1:49820 Accepted
+[Wed May 27 23:24:28 2026] 127.0.0.1:49820 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:24:28 2026] 127.0.0.1:49820 Closing
+[Wed May 27 23:24:28 2026] 127.0.0.1:49836 Accepted
+[Wed May 27 23:24:29 2026] 127.0.0.1:49836 [200]: GET /api/market/tradfi
+[Wed May 27 23:24:29 2026] 127.0.0.1:49836 Closing
+[Wed May 27 23:25:28 2026] 127.0.0.1:43114 Accepted
+[Wed May 27 23:25:28 2026] 127.0.0.1:43114 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:25:28 2026] 127.0.0.1:43114 Closing
+[Wed May 27 23:25:28 2026] 127.0.0.1:43116 Accepted
+[Wed May 27 23:25:29 2026] 127.0.0.1:43116 [200]: GET /api/market/tradfi
+[Wed May 27 23:25:29 2026] 127.0.0.1:43116 Closing
+[Wed May 27 23:26:28 2026] 127.0.0.1:33414 Accepted
+[Wed May 27 23:26:29 2026] 127.0.0.1:33414 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:26:29 2026] 127.0.0.1:33414 Closing
+[Wed May 27 23:26:29 2026] 127.0.0.1:33416 Accepted
+[Wed May 27 23:26:29 2026] 127.0.0.1:33416 [200]: GET /api/market/tradfi
+[Wed May 27 23:26:29 2026] 127.0.0.1:33416 Closing
+[Wed May 27 23:27:28 2026] 127.0.0.1:33062 Accepted
+[Wed May 27 23:27:28 2026] 127.0.0.1:33076 Accepted
+[Wed May 27 23:27:28 2026] 127.0.0.1:33062 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:27:28 2026] 127.0.0.1:33062 Closing
+[Wed May 27 23:27:29 2026] 127.0.0.1:33076 [200]: GET /api/market/tradfi
+[Wed May 27 23:27:29 2026] 127.0.0.1:33076 Closing
+[Wed May 27 23:28:28 2026] 127.0.0.1:48002 Accepted
+[Wed May 27 23:28:28 2026] 127.0.0.1:48002 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:28:28 2026] 127.0.0.1:48002 Closing
+[Wed May 27 23:28:28 2026] 127.0.0.1:48018 Accepted
+[Wed May 27 23:28:29 2026] 127.0.0.1:48018 [200]: GET /api/market/tradfi
+[Wed May 27 23:28:29 2026] 127.0.0.1:48018 Closing
+[Wed May 27 23:29:28 2026] 127.0.0.1:41866 Accepted
+[Wed May 27 23:29:28 2026] 127.0.0.1:41870 Accepted
+[Wed May 27 23:29:28 2026] 127.0.0.1:41866 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:29:28 2026] 127.0.0.1:41866 Closing
+[Wed May 27 23:29:29 2026] 127.0.0.1:41870 [200]: GET /api/market/tradfi
+[Wed May 27 23:29:29 2026] 127.0.0.1:41870 Closing
+[Wed May 27 23:30:28 2026] 127.0.0.1:48026 Accepted
+[Wed May 27 23:30:28 2026] 127.0.0.1:48034 Accepted
+[Wed May 27 23:30:28 2026] 127.0.0.1:48026 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:30:28 2026] 127.0.0.1:48026 Closing
+[Wed May 27 23:30:29 2026] 127.0.0.1:48034 [200]: GET /api/market/tradfi
+[Wed May 27 23:30:29 2026] 127.0.0.1:48034 Closing
+[Wed May 27 23:31:28 2026] 127.0.0.1:58938 Accepted
+[Wed May 27 23:31:28 2026] 127.0.0.1:58946 Accepted
+[Wed May 27 23:31:28 2026] 127.0.0.1:58938 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:31:28 2026] 127.0.0.1:58938 Closing
+[Wed May 27 23:31:29 2026] 127.0.0.1:58946 [200]: GET /api/market/tradfi
+[Wed May 27 23:31:29 2026] 127.0.0.1:58946 Closing
+[Wed May 27 23:32:28 2026] 127.0.0.1:54922 Accepted
+[Wed May 27 23:32:28 2026] 127.0.0.1:54922 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:32:28 2026] 127.0.0.1:54922 Closing
+[Wed May 27 23:32:28 2026] 127.0.0.1:54934 Accepted
+[Wed May 27 23:32:29 2026] 127.0.0.1:54934 [200]: GET /api/market/tradfi
+[Wed May 27 23:32:29 2026] 127.0.0.1:54934 Closing
+[Wed May 27 23:33:28 2026] 127.0.0.1:44858 Accepted
+[Wed May 27 23:33:28 2026] 127.0.0.1:44858 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:33:28 2026] 127.0.0.1:44858 Closing
+[Wed May 27 23:33:28 2026] 127.0.0.1:44866 Accepted
+[Wed May 27 23:33:29 2026] 127.0.0.1:44866 [200]: GET /api/market/tradfi
+[Wed May 27 23:33:29 2026] 127.0.0.1:44866 Closing
+[Wed May 27 23:34:28 2026] 127.0.0.1:35408 Accepted
+[Wed May 27 23:34:28 2026] 127.0.0.1:35408 [200]: GET /api/market/tradfi
+[Wed May 27 23:34:28 2026] 127.0.0.1:35408 Closing
+[Wed May 27 23:34:28 2026] 127.0.0.1:35414 Accepted
+[Wed May 27 23:34:29 2026] 127.0.0.1:35414 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:34:29 2026] 127.0.0.1:35414 Closing
+[Wed May 27 23:35:28 2026] 127.0.0.1:43580 Accepted
+[Wed May 27 23:35:28 2026] 127.0.0.1:43586 Accepted
+[Wed May 27 23:35:29 2026] 127.0.0.1:43580 [200]: GET /api/market/tradfi
+[Wed May 27 23:35:29 2026] 127.0.0.1:43580 Closing
+[Wed May 27 23:35:29 2026] 127.0.0.1:43586 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:35:29 2026] 127.0.0.1:43586 Closing
+[Wed May 27 23:36:28 2026] 127.0.0.1:43480 Accepted
+[Wed May 27 23:36:28 2026] 127.0.0.1:43480 [200]: GET /api/market/tradfi
+[Wed May 27 23:36:28 2026] 127.0.0.1:43480 Closing
+[Wed May 27 23:36:28 2026] 127.0.0.1:43490 Accepted
+[Wed May 27 23:36:29 2026] 127.0.0.1:43490 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:36:29 2026] 127.0.0.1:43490 Closing
+[Wed May 27 23:37:28 2026] 127.0.0.1:48948 Accepted
+[Wed May 27 23:37:30 2026] 127.0.0.1:48948 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:37:30 2026] 127.0.0.1:48948 Closing
+[Wed May 27 23:37:30 2026] 127.0.0.1:48952 Accepted
+[Wed May 27 23:37:30 2026] 127.0.0.1:48952 [200]: GET /api/market/tradfi
+[Wed May 27 23:37:30 2026] 127.0.0.1:48952 Closing
+[Wed May 27 23:38:28 2026] 127.0.0.1:37582 Accepted
+[Wed May 27 23:38:28 2026] 127.0.0.1:37582 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:38:28 2026] 127.0.0.1:37582 Closing
+[Wed May 27 23:38:28 2026] 127.0.0.1:37596 Accepted
+[Wed May 27 23:38:29 2026] 127.0.0.1:37596 [200]: GET /api/market/tradfi
+[Wed May 27 23:38:29 2026] 127.0.0.1:37596 Closing
+[Wed May 27 23:39:28 2026] 127.0.0.1:47034 Accepted
+[Wed May 27 23:39:28 2026] 127.0.0.1:47034 [200]: GET /api/market/tradfi
+[Wed May 27 23:39:28 2026] 127.0.0.1:47034 Closing
+[Wed May 27 23:39:28 2026] 127.0.0.1:47046 Accepted
+[Wed May 27 23:39:29 2026] 127.0.0.1:47046 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:39:29 2026] 127.0.0.1:47046 Closing
+[Wed May 27 23:40:28 2026] 127.0.0.1:34528 Accepted
+[Wed May 27 23:40:28 2026] 127.0.0.1:34528 [200]: GET /api/market/tradfi
+[Wed May 27 23:40:28 2026] 127.0.0.1:34528 Closing
+[Wed May 27 23:40:28 2026] 127.0.0.1:34536 Accepted
+[Wed May 27 23:40:29 2026] 127.0.0.1:34536 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:40:29 2026] 127.0.0.1:34536 Closing
+[Wed May 27 23:41:28 2026] 127.0.0.1:32780 Accepted
+[Wed May 27 23:41:28 2026] 127.0.0.1:32780 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:41:28 2026] 127.0.0.1:32780 Closing
+[Wed May 27 23:41:28 2026] 127.0.0.1:32792 Accepted
+[Wed May 27 23:41:29 2026] 127.0.0.1:32792 [200]: GET /api/market/tradfi
+[Wed May 27 23:41:29 2026] 127.0.0.1:32792 Closing
+[Wed May 27 23:42:28 2026] 127.0.0.1:45202 Accepted
+[Wed May 27 23:42:28 2026] 127.0.0.1:45208 Accepted
+[Wed May 27 23:42:28 2026] 127.0.0.1:45202 [200]: GET /api/market/tradfi
+[Wed May 27 23:42:28 2026] 127.0.0.1:45202 Closing
+[Wed May 27 23:42:29 2026] 127.0.0.1:45208 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:42:29 2026] 127.0.0.1:45208 Closing
+[Wed May 27 23:43:28 2026] 127.0.0.1:41568 Accepted
+[Wed May 27 23:43:28 2026] 127.0.0.1:41568 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:43:28 2026] 127.0.0.1:41568 Closing
+[Wed May 27 23:43:28 2026] 127.0.0.1:41580 Accepted
+[Wed May 27 23:43:29 2026] 127.0.0.1:41580 [200]: GET /api/market/tradfi
+[Wed May 27 23:43:29 2026] 127.0.0.1:41580 Closing
+[Wed May 27 23:44:28 2026] 127.0.0.1:47926 Accepted
+[Wed May 27 23:44:28 2026] 127.0.0.1:47926 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:44:28 2026] 127.0.0.1:47926 Closing
+[Wed May 27 23:44:28 2026] 127.0.0.1:47940 Accepted
+[Wed May 27 23:44:29 2026] 127.0.0.1:47940 [200]: GET /api/market/tradfi
+[Wed May 27 23:44:29 2026] 127.0.0.1:47940 Closing
+[Wed May 27 23:45:28 2026] 127.0.0.1:60394 Accepted
+[Wed May 27 23:45:28 2026] 127.0.0.1:60394 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:45:28 2026] 127.0.0.1:60394 Closing
+[Wed May 27 23:45:28 2026] 127.0.0.1:60398 Accepted
+[Wed May 27 23:45:29 2026] 127.0.0.1:60398 [200]: GET /api/market/tradfi
+[Wed May 27 23:45:29 2026] 127.0.0.1:60398 Closing
+[Wed May 27 23:46:28 2026] 127.0.0.1:41520 Accepted
+[Wed May 27 23:46:28 2026] 127.0.0.1:41536 Accepted
+[Wed May 27 23:46:28 2026] 127.0.0.1:41520 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:46:28 2026] 127.0.0.1:41520 Closing
+[Wed May 27 23:46:29 2026] 127.0.0.1:41536 [200]: GET /api/market/tradfi
+[Wed May 27 23:46:29 2026] 127.0.0.1:41536 Closing
+[Wed May 27 23:47:28 2026] 127.0.0.1:53756 Accepted
+[Wed May 27 23:47:28 2026] 127.0.0.1:53758 Accepted
+[Wed May 27 23:47:28 2026] 127.0.0.1:53756 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:47:28 2026] 127.0.0.1:53756 Closing
+[Wed May 27 23:47:29 2026] 127.0.0.1:53758 [200]: GET /api/market/tradfi
+[Wed May 27 23:47:29 2026] 127.0.0.1:53758 Closing
+[Wed May 27 23:48:28 2026] 127.0.0.1:51364 Accepted
+[Wed May 27 23:48:28 2026] 127.0.0.1:51366 Accepted
+[Wed May 27 23:48:28 2026] 127.0.0.1:51364 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:48:28 2026] 127.0.0.1:51364 Closing
+[Wed May 27 23:48:29 2026] 127.0.0.1:51366 [200]: GET /api/market/tradfi
+[Wed May 27 23:48:29 2026] 127.0.0.1:51366 Closing
+[Wed May 27 23:49:28 2026] 127.0.0.1:46018 Accepted
+[Wed May 27 23:49:28 2026] 127.0.0.1:46018 [200]: GET /api/market/tradfi
+[Wed May 27 23:49:28 2026] 127.0.0.1:46018 Closing
+[Wed May 27 23:49:28 2026] 127.0.0.1:46024 Accepted
+[Wed May 27 23:49:29 2026] 127.0.0.1:46024 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:49:29 2026] 127.0.0.1:46024 Closing
+[Wed May 27 23:50:29 2026] 127.0.0.1:53688 Accepted
+[Wed May 27 23:50:29 2026] 127.0.0.1:53688 [200]: GET /api/market/tradfi
+[Wed May 27 23:50:29 2026] 127.0.0.1:53688 Closing
+[Wed May 27 23:50:29 2026] 127.0.0.1:53700 Accepted
+[Wed May 27 23:50:31 2026] 127.0.0.1:53700 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:50:31 2026] 127.0.0.1:53700 Closing
+[Wed May 27 23:51:27 2026] 127.0.0.1:36156 Accepted
+[Wed May 27 23:51:28 2026] 127.0.0.1:36156 [200]: GET /api/market/fx-rates
+[Wed May 27 23:51:28 2026] 127.0.0.1:36156 Closing
+[Wed May 27 23:51:28 2026] 127.0.0.1:36160 Accepted
+[Wed May 27 23:51:28 2026] 127.0.0.1:36174 Accepted
+[Wed May 27 23:51:29 2026] 127.0.0.1:36160 [200]: GET /api/market/tradfi
+[Wed May 27 23:51:29 2026] 127.0.0.1:36160 Closing
+[Wed May 27 23:51:29 2026] 127.0.0.1:36174 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:51:29 2026] 127.0.0.1:36174 Closing
+[Wed May 27 23:52:28 2026] 127.0.0.1:53732 Accepted
+[Wed May 27 23:52:28 2026] 127.0.0.1:53742 Accepted
+[Wed May 27 23:52:28 2026] 127.0.0.1:53732 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:52:28 2026] 127.0.0.1:53732 Closing
+[Wed May 27 23:52:29 2026] 127.0.0.1:53742 [200]: GET /api/market/tradfi
+[Wed May 27 23:52:29 2026] 127.0.0.1:53742 Closing
+[Wed May 27 23:53:28 2026] 127.0.0.1:52376 Accepted
+[Wed May 27 23:53:28 2026] 127.0.0.1:52388 Accepted
+[Wed May 27 23:53:28 2026] 127.0.0.1:52376 [200]: GET /api/market/tradfi
+[Wed May 27 23:53:28 2026] 127.0.0.1:52376 Closing
+[Wed May 27 23:53:29 2026] 127.0.0.1:52388 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:53:29 2026] 127.0.0.1:52388 Closing
+[Wed May 27 23:54:28 2026] 127.0.0.1:39076 Accepted
+[Wed May 27 23:54:28 2026] 127.0.0.1:39076 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:54:28 2026] 127.0.0.1:39076 Closing
+[Wed May 27 23:54:29 2026] 127.0.0.1:39084 Accepted
+[Wed May 27 23:54:29 2026] 127.0.0.1:39084 [200]: GET /api/market/tradfi
+[Wed May 27 23:54:29 2026] 127.0.0.1:39084 Closing
+[Wed May 27 23:55:28 2026] 127.0.0.1:58892 Accepted
+[Wed May 27 23:55:28 2026] 127.0.0.1:58900 Accepted
+[Wed May 27 23:55:28 2026] 127.0.0.1:58892 [200]: GET /api/market/tradfi
+[Wed May 27 23:55:28 2026] 127.0.0.1:58892 Closing
+[Wed May 27 23:55:29 2026] 127.0.0.1:58900 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:55:29 2026] 127.0.0.1:58900 Closing
+[Wed May 27 23:56:28 2026] 127.0.0.1:41340 Accepted
+[Wed May 27 23:56:28 2026] 127.0.0.1:41344 Accepted
+[Wed May 27 23:56:28 2026] 127.0.0.1:41340 [200]: GET /api/market/tradfi
+[Wed May 27 23:56:28 2026] 127.0.0.1:41340 Closing
+[Wed May 27 23:56:29 2026] 127.0.0.1:41344 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:56:29 2026] 127.0.0.1:41344 Closing
+[Wed May 27 23:57:28 2026] 127.0.0.1:58616 Accepted
+[Wed May 27 23:57:28 2026] 127.0.0.1:58616 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:57:28 2026] 127.0.0.1:58616 Closing
+[Wed May 27 23:57:28 2026] 127.0.0.1:58630 Accepted
+[Wed May 27 23:57:29 2026] 127.0.0.1:58630 [200]: GET /api/market/tradfi
+[Wed May 27 23:57:29 2026] 127.0.0.1:58630 Closing
+[Wed May 27 23:58:28 2026] 127.0.0.1:44818 Accepted
+[Wed May 27 23:58:28 2026] 127.0.0.1:44830 Accepted
+[Wed May 27 23:58:28 2026] 127.0.0.1:44818 [200]: GET /api/market/tradfi
+[Wed May 27 23:58:28 2026] 127.0.0.1:44818 Closing
+[Wed May 27 23:58:29 2026] 127.0.0.1:44830 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:58:29 2026] 127.0.0.1:44830 Closing
+[Wed May 27 23:59:28 2026] 127.0.0.1:33092 Accepted
+[Wed May 27 23:59:28 2026] 127.0.0.1:33108 Accepted
+[Wed May 27 23:59:28 2026] 127.0.0.1:33092 [200]: GET /api/market/tradfi
+[Wed May 27 23:59:28 2026] 127.0.0.1:33092 Closing
+[Wed May 27 23:59:29 2026] 127.0.0.1:33108 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Wed May 27 23:59:29 2026] 127.0.0.1:33108 Closing
+[Thu May 28 00:00:28 2026] 127.0.0.1:49656 Accepted
+[Thu May 28 00:00:29 2026] 127.0.0.1:49656 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Thu May 28 00:00:29 2026] 127.0.0.1:49656 Closing
+[Thu May 28 00:00:29 2026] 127.0.0.1:49666 Accepted
+[Thu May 28 00:00:29 2026] 127.0.0.1:49666 [200]: GET /api/market/tradfi
+[Thu May 28 00:00:29 2026] 127.0.0.1:49666 Closing
+[Thu May 28 00:01:28 2026] 127.0.0.1:45358 Accepted
+[Thu May 28 00:01:28 2026] 127.0.0.1:45372 Accepted
+[Thu May 28 00:01:28 2026] 127.0.0.1:45358 [200]: GET /api/market/tradfi
+[Thu May 28 00:01:28 2026] 127.0.0.1:45358 Closing
+[Thu May 28 00:01:29 2026] 127.0.0.1:45372 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Thu May 28 00:01:29 2026] 127.0.0.1:45372 Closing
+[Thu May 28 00:02:28 2026] 127.0.0.1:44416 Accepted
+[Thu May 28 00:02:28 2026] 127.0.0.1:44416 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Thu May 28 00:02:28 2026] 127.0.0.1:44416 Closing
+[Thu May 28 00:02:28 2026] 127.0.0.1:44432 Accepted
+[Thu May 28 00:02:29 2026] 127.0.0.1:44432 [200]: GET /api/market/tradfi
+[Thu May 28 00:02:29 2026] 127.0.0.1:44432 Closing
+[Thu May 28 00:03:28 2026] 127.0.0.1:47256 Accepted
+[Thu May 28 00:03:28 2026] 127.0.0.1:47270 Accepted
+[Thu May 28 00:03:28 2026] 127.0.0.1:47256 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Thu May 28 00:03:28 2026] 127.0.0.1:47256 Closing
+[Thu May 28 00:03:29 2026] 127.0.0.1:47270 [200]: GET /api/market/tradfi
+[Thu May 28 00:03:29 2026] 127.0.0.1:47270 Closing
+[Thu May 28 00:04:28 2026] 127.0.0.1:33814 Accepted
+[Thu May 28 00:04:28 2026] 127.0.0.1:33820 Accepted
+[Thu May 28 00:04:28 2026] 127.0.0.1:33814 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Thu May 28 00:04:28 2026] 127.0.0.1:33814 Closing
+[Thu May 28 00:04:29 2026] 127.0.0.1:33820 [200]: GET /api/market/tradfi
+[Thu May 28 00:04:29 2026] 127.0.0.1:33820 Closing
+[Thu May 28 00:05:28 2026] 127.0.0.1:58974 Accepted
+[Thu May 28 00:05:28 2026] 127.0.0.1:58986 Accepted
+[Thu May 28 00:05:28 2026] 127.0.0.1:58974 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Thu May 28 00:05:28 2026] 127.0.0.1:58974 Closing
+[Thu May 28 00:05:29 2026] 127.0.0.1:58986 [200]: GET /api/market/tradfi
+[Thu May 28 00:05:29 2026] 127.0.0.1:58986 Closing
+[Thu May 28 00:06:28 2026] 127.0.0.1:44030 Accepted
+[Thu May 28 00:06:28 2026] 127.0.0.1:44030 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Thu May 28 00:06:28 2026] 127.0.0.1:44030 Closing
+[Thu May 28 00:06:28 2026] 127.0.0.1:44044 Accepted
+[Thu May 28 00:06:29 2026] 127.0.0.1:44044 [200]: GET /api/market/tradfi
+[Thu May 28 00:06:29 2026] 127.0.0.1:44044 Closing
+[Thu May 28 00:07:28 2026] 127.0.0.1:53206 Accepted
+[Thu May 28 00:07:28 2026] 127.0.0.1:53206 [200]: GET /api/market/tradfi
+[Thu May 28 00:07:28 2026] 127.0.0.1:53206 Closing
+[Thu May 28 00:07:28 2026] 127.0.0.1:53208 Accepted
+[Thu May 28 00:07:29 2026] 127.0.0.1:53208 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Thu May 28 00:07:29 2026] 127.0.0.1:53208 Closing
+[Thu May 28 00:08:28 2026] 127.0.0.1:48472 Accepted
+[Thu May 28 00:08:28 2026] 127.0.0.1:48472 [200]: GET /api/market/tradfi
+[Thu May 28 00:08:28 2026] 127.0.0.1:48472 Closing
+[Thu May 28 00:08:28 2026] 127.0.0.1:48488 Accepted
+[Thu May 28 00:08:29 2026] 127.0.0.1:48488 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Thu May 28 00:08:29 2026] 127.0.0.1:48488 Closing
+[Thu May 28 00:09:28 2026] 127.0.0.1:36954 Accepted
+[Thu May 28 00:09:28 2026] 127.0.0.1:36954 [200]: GET /api/market/tradfi
+[Thu May 28 00:09:28 2026] 127.0.0.1:36954 Closing
+[Thu May 28 00:09:28 2026] 127.0.0.1:36960 Accepted
+[Thu May 28 00:09:29 2026] 127.0.0.1:36960 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Thu May 28 00:09:29 2026] 127.0.0.1:36960 Closing
+[Thu May 28 00:10:28 2026] 127.0.0.1:47320 Accepted
+[Thu May 28 00:10:28 2026] 127.0.0.1:47320 [200]: GET /api/market/tradfi
+[Thu May 28 00:10:28 2026] 127.0.0.1:47320 Closing
+[Thu May 28 00:10:28 2026] 127.0.0.1:47332 Accepted
+[Thu May 28 00:10:29 2026] 127.0.0.1:47332 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,tron,bitcoin-cash
+[Thu May 28 00:10:29 2026] 127.0.0.1:47332 Closing
